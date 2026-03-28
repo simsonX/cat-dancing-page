@@ -1,0 +1,67 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.btn-play {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.04em;
+}
+
+.btn-play.playing {
+  background: linear-gradient(135deg, #FF8FAB, #ff6b9d);
+  color: white;
+  box-shadow: 0 6px 20px rgba(255,107,157,0.4);
+}
+
+.btn-play.paused {
+  background: linear-gradient(135deg, #6BCB77, #4caf50);
+  color: white;
+  box-shadow: 0 6px 20px rgba(76,175,80,0.4);
+}
+
+.btn-play:hover {
+  transform: translateY(-2px) scale(1.04);
+}
+
+.btn-play:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.speed-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-speed {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 2px solid #e0c9f5;
+  border-radius: 30px;
+  background: white;
+  color: #8a6fb5;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-speed:hover {
+  border-color: #b388e8;
+  background: #f5edff;
+}
+
+.btn-speed.active {
+  background: linear-gradient(135deg, #b388e8, #9c5fe0);
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 4px 12px rgba(155,95,224,0.35);
+}
